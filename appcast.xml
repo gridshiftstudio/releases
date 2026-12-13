@@ -7,6 +7,42 @@
     <language>en</language>
 
     <item>
+      <title>Version 0.33.0</title>
+      <pubDate>Sun, 13 Dec 2026 22:00:36 +0000</pubDate>
+      <sparkle:version>126</sparkle:version>
+      <sparkle:shortVersionString>0.33.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Features</h2>
+<ul>
+<li><strong>Type as a folder tree.</strong> Every sample, pattern and preset sits in one Type, such as Drums › Kick or Bass › 808, on the Mac and the iPhone. All other tags sit in groups such as Character, Genre and Collection.</li>
+<li><strong>Smart Lists as rules.</strong> A Smart List matches all or any of its rules, such as Type is Drums › Kick and Genre is not Trap. One dialog serves samples, patterns and presets.</li>
+<li><strong>Sort by sound.</strong> The Waveform header sorts the library list by how the samples sound.</li>
+<li><strong>Create Instrument from Clip (experimental).</strong> Turns a tonal audio clip, such as a bass or keys part, into a MIDI track playing Gridshift's own synth, with a patch searched to sound like the clip. Switch it on under Settings ▸ Experimental first.</li>
+<li><strong>The Trash on the iPhone.</strong> Deleted samples can be auditioned, searched and restored on the iPhone.</li>
+</ul>
+<h2>Improvements</h2>
+<ul>
+<li><strong>The effect chain</strong> shows the plugins without cards, with one plugin toolbar.</li>
+<li><strong>The library window</strong> gets column headers that sort, a tag column like the mailboxes in Mail, and a search field that completes tags.</li>
+<li><strong>The Format</strong> (Loop, One-Shot, Note) decides how a sample plays: a Note on the Sampler, the rest as slices.</li>
+<li><strong>Saving to the library</strong> asks for the Type and tags.</li>
+<li><strong>A Type's list</strong> suggests samples that sound like it, and a decided suggestion plays the next one.</li>
+<li><strong>Tags and tag groups</strong> read in title case.</li>
+<li><strong>On the iPhone</strong>, the player menu moves a project to a collection or deletes it, and every Library screen answers the Search tab.</li>
+<li><strong>Heavy plugin projects</strong> use every performance core, with fewer dropouts.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Name dialogs</strong> open with the cursor in the field.</li>
+<li><strong>Type counts</strong> follow a move on the Mac and the iPhone.</li>
+<li><strong>On the iPhone</strong>, a preview stops when you leave its screen, and the player opens on the project you tapped.</li>
+</ul> 
+      ]]></description>
+      <enclosure url="https://github.com/gridshiftstudio/releases/releases/download/v0.33.0/Gridshift.pkg" type="application/octet-stream" sparkle:edSignature="Xa2GCuy7FTObOUBj6v13YcA4Gne7Kk2VF/mG3oWuDyzGtwHlHaoOt8IbicvGs0+SIyBaxrOXkzQfZgvDOLK+BQ==" length="145388241" sparkle:installationType="package"/>
+    </item>
+
+    <item>
       <title>Version 0.32.3</title>
       <pubDate>Thu, 26 Nov 2026 09:33:08 +0000</pubDate>
       <sparkle:version>125</sparkle:version>
