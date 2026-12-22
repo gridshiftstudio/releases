@@ -7,6 +7,64 @@
     <language>en</language>
 
     <item>
+      <title>Version 0.34.0</title>
+      <pubDate>Tue, 22 Dec 2026 21:12:59 +0000</pubDate>
+      <sparkle:version>127</sparkle:version>
+      <sparkle:shortVersionString>0.34.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Features</h2>
+<ul>
+<li><strong>The Mixer.</strong> Press ⇧⌘M or click the new button in the transport bar to see every track side by side in narrow columns: its signal, level and fader, then the Mix rows, duckings and sends. Set several tracks at once, and drag the edges for more tracks.</li>
+<li><strong>Ducking in three modes.</strong> Curve plays a shape you draw, Follow listens to the trigger's level like a sidechain compressor, and Spectral ducks only the frequencies the trigger plays. Split a duck into bands, each with its own values, hear a band alone on its headphones button, and see the track before and after the duck in every mode.</li>
+<li><strong>Replace drums from the library.</strong> A drum loop, a drums stem or a kick, snare or cymbals track plays your own one-shots on its hits, each at its level. Next Drum Sound tries the next match.</li>
+<li><strong>Ghost notes on their own track.</strong> The quiet hits of a kick or snare move to a track of their own, so they get their own level, ducking and sound. Rebuild does it for you.</li>
+<li><strong>Arrange with the loop.</strong> Duplicate the loop, clear it, or insert or delete its bars across the whole song. ⌘L on a locator loops that part.</li>
+<li><strong>Chords on one key.</strong> The Chords keys layout (⌥K, then Chords) plays a whole chord per key with smooth voice leading, and ↑ / ↓ invert the chord you hold.</li>
+<li><strong>Normalize and Trim Silence in the library.</strong> A sample plays louder, or from its first sound, in the library and on every track. Trim Silence now works on quantized clips too.</li>
+<li><strong>A second take extends the recording.</strong> Recording audio again on the same track adds to its own recording.</li>
+<li><strong>Export Cover…</strong> saves the project's cover in release size, one file that fits Spotify, Apple Music, DistroKid and Bandcamp.</li>
+</ul>
+<h2>Improvements</h2>
+<ul>
+<li><strong>A song lands on the grid</strong>: dropped into an empty project, it sets the tempo and Bar 1; next to other clips, it asks whether to set the project's tempo or stretch the song. Align Song to Grid does it later.</li>
+<li><strong>The transport bar</strong> is one symmetrical bar and can show the notes you play and the bar counter.</li>
+<li><strong>The Sample Editor's Tempo tab</strong> fits its window, with a few chips like Slices.</li>
+<li><strong>Adding an effect between two others</strong>: point between them and click the plus.</li>
+<li><strong>Add Return Track</strong> opens the effect list, and the first effect names the Return.</li>
+<li><strong>The sidechain</strong> asks two plain questions: what triggers it, and what the plugin gets.</li>
+<li><strong>The Mix section is quieter</strong>: the fader lies on the level meter, the signal takes the track's color while it plays, and only the values you set show a number. The knobs come with the pointer.</li>
+<li><strong>The mix shows how much the clipper cuts off</strong>, in orange above the line in the signal view.</li>
+<li><strong>Types drag like folders</strong> in the library sidebar: above, inside or below another Type.</li>
+<li><strong>New tracks take the name of their sound</strong>, and the tutorial starts at 120 BPM with your plugins already found.</li>
+<li><strong>Patterns under a Type</strong> list the patterns of the Types above it too, and a pattern on a new track loads the Type's sound.</li>
+<li><strong>An edge drag resizes every selected clip</strong>, and several projects can be filed or deleted at once.</li>
+<li><strong>Escape</strong> closes the Projects and Library windows, one step per press.</li>
+<li><strong>Library previews</strong> play in stereo, skip the Master's effects, and stop when you drag.</li>
+<li><strong>Ask AI</strong> hears the clip's audio when converting audio to MIDI with ChatGPT.</li>
+<li><strong>On the iPhone</strong>, swiping right sets the Type, moving or deleting a project in the player goes on to the next one, and the Sampler draws its envelope and LFO like the Mac.</li>
+<li><strong>The library and the command palette</strong> open and type faster with big preset libraries.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Editing while the loop plays</strong> sounds as it does after Stop and Play: no notes hang or go missing, samples stay on time, and a normalized sample plays as loud as in a bounce.</li>
+<li><strong>Your ears are protected</strong>: a broken or far too loud signal is muted or limited before it reaches your speakers or headphones.</li>
+<li><strong>Renamed library Types keep their samples</strong>, and a new Type takes none away from the others. Types renamed in 0.33.0 get theirs back.</li>
+<li><strong>Songs from older versions sound as before</strong>: Trim Silence stays off where it was never heard. A song saved with this version can't be saved over by an older Gridshift.</li>
+<li><strong>Dragging a clip's edge</strong> stops at the end of its sample, lands on the grid, and shows the waveform while you drag.</li>
+<li><strong>MIDI Capture (⇧C)</strong> keeps only your last take, with the notes as you played them.</li>
+<li><strong>The command palette</strong> runs the command you typed when you press Return.</li>
+<li><strong>After a crash</strong>, Gridshift offers your unsaved work back, plugin-window changes included, and a failed save stays on screen.</li>
+<li><strong>Spectral ducking</strong> no longer dips the bass at a deep duck's onset and renders the same live and in a bounce.</li>
+<li><strong>A clicked effect</strong> shows its selection ring.</li>
+<li><strong>Small Mac annoyances</strong>: Reset asks first, silent commands say why, duplicated tracks get their own automation.</li>
+<li><strong>On the iPhone</strong>, loop ends of a Note sample drag directly, and the sampler playhead wraps at the loop ends.</li>
+</ul> 
+      ]]></description>
+      <enclosure url="https://github.com/gridshiftstudio/releases/releases/download/v0.34.0/Gridshift.pkg" type="application/octet-stream" sparkle:edSignature="cPf9sfK839OJnJmeUU03HfLGT/9UArxzkXj4tO0rJd/vgR8sdkUfN+gRC+Nb9IWkj7gESpVyFZoGwDfDR0/pDA==" length="146968190" sparkle:installationType="package"/>
+    </item>
+
+    <item>
       <title>Version 0.33.0</title>
       <pubDate>Sun, 13 Dec 2026 22:00:36 +0000</pubDate>
       <sparkle:version>126</sparkle:version>
