@@ -7,6 +7,37 @@
     <language>en</language>
 
     <item>
+      <title>Version 0.34.1</title>
+      <pubDate>Wed, 23 Dec 2026 10:33:28 +0000</pubDate>
+      <sparkle:version>128</sparkle:version>
+      <sparkle:shortVersionString>0.34.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Improvements</h2>
+<ul>
+<li><strong>The Inspector has its sliders back</strong>: the name on the left, the slider on the right, so longer names like Highpass are no longer cut short. The Sampler's rows and Groove Amount follow. The Mixer keeps its quiet lines.</li>
+<li><strong>Level meters look the same everywhere</strong>: in the Inspector, in the Mixer and between the effects, in the track's color and with a straight top edge.</li>
+<li><strong>The Mixer has the tone of the main window</strong>, and the colors of your clips show through. It slides in from the bottom edge.</li>
+<li><strong>The library's inspector</strong> runs up to the top of the window, as in Projects.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Opening the Library</strong> no longer uploads thousands of samples to iCloud again. It can happen one last time after this update.</li>
+<li><strong>Short sounds play to their end in library previews.</strong> The preview copies of some samples stopped up to a tenth of a second early; Gridshift makes those copies again in the background.</li>
+<li><strong>Waveforms in the library list</strong> show Normalize, and keep their shape once the sample has loaded.</li>
+<li><strong>A Smooth clip in a loop</strong> sounds the same on every pass.</li>
+</ul>
+]]></description>
+      <enclosure
+        url="https://github.com/gridshiftstudio/releases/releases/download/v0.34.1/Gridshift.pkg"
+        type="application/octet-stream"
+        sparkle:edSignature="9EPYfHC4KiZOXKwWSGUjbmAZZd/2CAJyWzPgJwLQOCyOwj4sVPCpu9AwSTYx/xbso3wBEAAB0QdCZyAgyUvJDA=="
+        length="146969864"
+        sparkle:installationType="package"
+      />
+    </item>
+
+    <item>
       <title>Version 0.34.0</title>
       <pubDate>Tue, 22 Dec 2026 21:12:59 +0000</pubDate>
       <sparkle:version>127</sparkle:version>
