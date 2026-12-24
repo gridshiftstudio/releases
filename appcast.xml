@@ -7,6 +7,47 @@
     <language>en</language>
 
     <item>
+      <title>Version 0.34.2</title>
+      <pubDate>Thu, 24 Dec 2026 12:01:58 +0000</pubDate>
+      <sparkle:version>129</sparkle:version>
+      <sparkle:shortVersionString>0.34.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Features</h2>
+<ul>
+<li><strong>The Mixer in its own window.</strong> Click the button at the Mixer's top left and it moves into a window of its own, for example on a second screen. The columns share its width, a taller window makes the faders longer, and ⇧⌘M opens it where it was last.</li>
+<li><strong>Browse the library by tag.</strong> The sidebar lists Genre, Character, Source, Collection and Effect Type below the Types. Click a tag to see its samples, patterns and presets, drop items on it to tag them, drag it under another tag, or right-click it to rename, merge or delete it.</li>
+</ul>
+<h2>Improvements</h2>
+<ul>
+<li><strong>Rebuild from Library</strong> gives a more usable first result: the bass gets an instrument again, levels follow the whole song, and only clear fades and filter sweeps become automation. Choose between the song's groove and your project's.</li>
+<li><strong>The Sampler shows what you hear</strong>: the waveform takes the shape of the volume envelope, and the frequencies behind the filter move with the note. The first drag on an unused envelope puts it on Volume.</li>
+<li><strong>Preset previews fit the Type</strong>: a bass plays a bassline in its own register, a pad chords, a lead a melody, or a pattern from your library.</li>
+<li><strong>Search goes by Type too</strong>: :kick finds every sample on the Type Kick, whatever the file is called, and presets are found by the name of their Type.</li>
+<li><strong>Deleting a Type asks first</strong> and says what is on it. Rename a Type to the name of the one beside it to merge the two.</li>
+<li><strong>The library's inspector</strong> keeps its rows on one line, with pop-ups instead of links. Instrument presets no longer ask for Instrument tags, their Type says it.</li>
+<li><strong>The Library window</strong> opens faster again with a big library.</li>
+<li><strong>Long samples in the Sample Editor</strong> hide their slice markers when zoomed out, so the waveform stays readable.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Ducking goes on</strong> when you drag the loop's end left just as the loop starts over.</li>
+<li><strong>The Curve editor</strong> shows one duck, seen from its trigger.</li>
+<li><strong>Stop</strong> no longer lags while the ducking editor is open.</li>
+<li><strong>The Sample Editor</strong> keeps its slice pads inside the window with a whole song.</li>
+<li><strong>The Mixer</strong> no longer flashes before it slides in.</li>
+</ul>
+]]></description>
+      <enclosure
+        url="https://github.com/gridshiftstudio/releases/releases/download/v0.34.2/Gridshift.pkg"
+        type="application/octet-stream"
+        sparkle:edSignature="FSLp9/PNjvcXjd+AORwkWHc0Bblo/suSx+ARKwL2q65RKV7QnR8kxIpLTh0QpQYSybA3GqW5rrv0jrU/91uIDg=="
+        length="147237063"
+        sparkle:installationType="package"
+      />
+    </item>
+
+    <item>
       <title>Version 0.34.1</title>
       <pubDate>Wed, 23 Dec 2026 10:33:28 +0000</pubDate>
       <sparkle:version>128</sparkle:version>
