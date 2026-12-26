@@ -7,6 +7,83 @@
     <language>en</language>
 
     <item>
+      <title>Version 0.34.3</title>
+      <pubDate>Sat, 26 Dec 2026 02:37:23 +0000</pubDate>
+      <sparkle:version>130</sparkle:version>
+      <sparkle:shortVersionString>0.34.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Features</h2>
+<ul>
+<li><strong>Find Preset by Sound.</strong> Select a stem or recording, press ⌘K and run Find Preset by Sound…: Gridshift loads your preset that sounds closest, with the clip's notes on a new track. Next Preset by Sound tries the next match.</li>
+<li><strong>Undo in the Library.</strong> ⌘Z takes back your last change there, on one sample or thousands. It does not cover imports, Empty Trash, Delete Immediately, or Smart Lists you make, edit or delete.</li>
+<li><strong>Pitch and Reverse for a single slice.</strong> Click a slice's pad in the Sample Editor and tune it or turn it around on its own (not with Smooth).</li>
+<li><strong>Export Separate Tracks.</strong> Pick Separate Tracks in the Export Audio sheet for a folder with one file per group, per track outside a group, and per return.</li>
+<li><strong>Pedal, mod wheel and pitch bend</strong> are recorded into MIDI clips with your notes, and heard in playback and exports.</li>
+<li><strong>A crashing plugin no longer locks your song.</strong> Gridshift offers to open the song with that plugin switched off, and Turn On brings it back with its settings.</li>
+<li><strong>Loudness on the Master.</strong> The mix section shows Integrated and Short-term loudness, True Peak and stereo correlation the whole time.</li>
+<li><strong>Join audio clips.</strong> ⌘J now makes one clip out of several audio clips too, with effects and automation still live.</li>
+<li><strong>Clean Up Project…</strong> in the File menu finds audio files the project no longer uses and moves them to the Trash.</li>
+<li><strong>Export MIDI Clip…</strong> in the Command Palette saves the selected clips as a .mid file.</li>
+</ul>
+<h2>Improvements</h2>
+<ul>
+<li><strong>Gridshift opens with your last project.</strong> Hold ⇧ while it starts for a new one, or change it in Settings under Defaults.</li>
+<li><strong>Two Macs on one song</strong>: ⌘S asks before it replaces what the other Mac saved, and a song without unsaved changes loads the newer save by itself.</li>
+<li><strong>Every key sounds the pitch it says</strong>, also with presets tuned an octave or two lower. Existing songs keep their octave, and another one is in the instrument's right-click menu.</li>
+<li><strong>Rebuild from Library</strong> hears more of your presets, writes cleaner notes, keeps clip fades and quiet parts, and plays the original bass, piano, guitar and other parts first, with the rebuilt track muted below.</li>
+<li><strong>The mix filter</strong> has gentler slopes, Highpass 6 and Lowpass 6. Older versions of Gridshift cannot open a song that uses them.</li>
+<li><strong>A count-in</strong> now comes before audio recordings too.</li>
+<li><strong>Undo</strong> goes back 200 steps.</li>
+<li><strong>Media keys and AirPods</strong> can start and stop Gridshift. Switch it on in Settings under MIDI.</li>
+<li><strong>The Library</strong> shows BPM and Key as columns, a tag filter finds the same samples everywhere, and preset Smart Lists have an icon and a color.</li>
+<li><strong>Samples that are still in iCloud</strong> can be dragged onto the arrangement.</li>
+<li><strong>A key Gridshift only guessed</strong> has a question mark, such as F# ?.</li>
+<li><strong>Save Stem to Library</strong> is in the Command Palette, and saving a stem that sits in the Trash brings it back.</li>
+<li><strong>The mixer's plus</strong> adds an effect and leaves the mixer open.</li>
+<li><strong>Opening a project</strong> can be canceled.</li>
+<li><strong>The Command Palette</strong> knows words from other DAWs, such as freeze or glue, and can repeat your last command.</li>
+</ul>
+<h2>Songs That Can Sound Different</h2>
+<ul>
+<li><strong>Ducking</strong>: three bands with only the mids ducked no longer bang in the bass, Spectral no longer clicks in the lows, and Follow and Spectral now work on the group that holds the kick.</li>
+<li><strong>Triggers behind latency</strong>: a duck, a compressor's sidechain or a plugin played by notes now reacts together with the sound.</li>
+<li><strong>Synced plugins</strong> always get the song's tempo and bar, so a synced delay or gate that ran at the wrong tempo follows the song.</li>
+<li><strong>Cut clips</strong>: a quantized clip that starts inside a hit plays the rest of that hit, and cut clips open and close without a click.</li>
+<li><strong>Quantized Smooth clips</strong> play to their end, and stay silent where a slice is shortened or faded out.</li>
+<li><strong>Recorded slices</strong> keep their length when the tempo changes.</li>
+<li><strong>Limit and Clip</strong> start the next note at full level after a volume jump, and the two brighter kinds of Hard keep more of the highs.</li>
+<li><strong>Reverb and delay on a return with Limit</strong> ring out when you pull its fader down.</li>
+<li><strong>All stems at zero</strong> is silence, no longer the full original.</li>
+<li><strong>The Sampler's loop mode Natural</strong> is gone; sounds that used it play as Classic.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Saving</strong>: quitting, Save As or opening another song during a save no longer leaves a copy without its samples, and loading a version asks before it replaces saved work.</li>
+<li><strong>Recording</strong>: quitting or opening another song during a take, or a full disk, no longer costs you the recording, and recorded notes land where you played them.</li>
+<li><strong>No more crashes</strong> when you change the audio device or buffer size during playback, open a damaged MIDI file, export AAC at high sample rates, or search presets of some plugins.</li>
+<li><strong>Other tracks</strong> no longer drop out while you edit a song with a slow plugin.</li>
+<li><strong>Notes</strong> no longer hang after you unplug a keyboard, open a menu or remove a MIDI effect.</li>
+<li><strong>Exports</strong> no longer run a bounced clip through the Master's effects, and Bounce in Place no longer replaces a track with silence when a sample file is missing.</li>
+<li><strong>Automation</strong> stays with its effect when you add, move or remove others.</li>
+<li><strong>Melodyne and PitchNet</strong>: a clip you split or copy before the plugin has loaded keeps its pitch edits.</li>
+<li><strong>Undo while a sample is still being analyzed</strong> keeps its slices and tempo.</li>
+<li><strong>Presets and shapes</strong> renamed only by capitals are no longer deleted.</li>
+<li><strong>One start without iCloud</strong> no longer resets your monitor profile, ducking shapes or sampler starts.</li>
+<li><strong>Switching the mix filter's mode</strong> no longer clicks.</li>
+<li><strong>A new sample</strong> no longer waits until all others are analyzed.</li>
+</ul>
+]]></description>
+      <enclosure
+        url="https://github.com/gridshiftstudio/releases/releases/download/v0.34.3/Gridshift.pkg"
+        type="application/octet-stream"
+        sparkle:edSignature="9wqIN9m5O7QEN0c1ZZuxqsUO9OlY3C8kH+Gg9j0zthI12N4O0cpdHJZd7kkEJtYwGbSHZ4pAt04TO24fjNleDg=="
+        length="149843896"
+        sparkle:installationType="package"
+      />
+    </item>
+
+    <item>
       <title>Version 0.34.2</title>
       <pubDate>Thu, 24 Dec 2026 12:01:58 +0000</pubDate>
       <sparkle:version>129</sparkle:version>
