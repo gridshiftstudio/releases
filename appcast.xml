@@ -7,6 +7,47 @@
     <language>en</language>
 
     <item>
+      <title>Version 0.34.4</title>
+      <pubDate>Sat, 26 Dec 2026 20:02:03 +0000</pubDate>
+      <sparkle:version>131</sparkle:version>
+      <sparkle:shortVersionString>0.34.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Features</h2>
+<ul>
+<li><strong>Paint a row of clips or notes.</strong> Select a clip or mark notes, then hold ⇧⌘ and drag: Gridshift sets copies one behind the other, up to where you let go. A single hit lands on every grid line.</li>
+</ul>
+<h2>Improvements</h2>
+<ul>
+<li><strong>Solo wins over Mute.</strong> Solo a muted track to hear it, for example a reference track. Turn the solo off and it is muted again.</li>
+<li><strong>Samples play at their real pitch, octave included.</strong> Gridshift now hears which note a sample sounds at, so a bass note lands in the octave you play. Samples already in your songs keep their tuning.</li>
+<li><strong>Find Preset by Sound</strong> compares up to 600 of your presets instead of 120, finds the right one more often, and stops as soon as one is clearly the closest.</li>
+<li><strong>Compare with one click</strong> after Rebuild from Library, Replace Drums, Find Preset by Sound or a stem split: the original's whole track is muted, so you only unmute the track. If it holds other clips, only the replaced clip is muted.</li>
+<li><strong>The effect toolbar</strong> is in a clearer order: presets first, then Sidechain and Parameters, then Gain Match and Mix.</li>
+<li><strong>Saving to the Library</strong> asks only for the tags that fit: no Character for a pattern, and Effect Type and For on an effect preset.</li>
+<li><strong>The Trash</strong> is now at the top of the Library sidebar, below Duplicates.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Bounces, exports and preset previews</strong> no longer lose the first note with Osirus.</li>
+<li><strong>Dropping a sample on a Type</strong> no longer waits for iCloud, and no row in the Library sidebar stays lit after a drag.</li>
+<li><strong>A preset's preview</strong> stops as soon as you play, and a short key press is heard even while the preset is still loading.</li>
+<li><strong>Some presets</strong> played in the wrong octave. They are measured again the next time you use them; tracks in your songs keep their octave.</li>
+<li><strong>Melodyne edits</strong> on clips you split or copy before the plugin has loaded now survive saving and reopening the song.</li>
+<li><strong>A soloed group</strong> plays all of its tracks, also when a track in one of its subgroups is soloed too.</li>
+<li><strong>Unmuting a group</strong> no longer leaves its tracks silent.</li>
+</ul>
+]]></description>
+      <enclosure
+        url="https://github.com/gridshiftstudio/releases/releases/download/v0.34.4/Gridshift.pkg"
+        type="application/octet-stream"
+        sparkle:edSignature="lsXjBGrTuNE8X60JnZ+8XedEgAfrROA4f01kOJm0YVvBXsfwr8aoGetMnarBekhNl7rcDfPBbaxeh2vnmKUZCQ=="
+        length="150039488"
+        sparkle:installationType="package"
+      />
+    </item>
+
+    <item>
       <title>Version 0.34.3</title>
       <pubDate>Sat, 26 Dec 2026 02:37:23 +0000</pubDate>
       <sparkle:version>130</sparkle:version>
