@@ -7,6 +7,42 @@
     <language>en</language>
 
     <item>
+      <title>Version 0.34.5</title>
+      <pubDate>Sun, 27 Dec 2026 10:58:23 +0000</pubDate>
+      <sparkle:version>133</sparkle:version>
+      <sparkle:shortVersionString>0.34.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Features</h2>
+<ul>
+<li><strong>Full Song.</strong> Split Clip into Stems… has a new first choice that takes a whole song apart. Kick, snare and their ghost notes each play one sample cut from the song, so you swap a drum by changing its track's sound (⌥S). What those samples do not play stays on Kick Rest and Snare Rest; cymbals and all other parts keep their own audio.</li>
+<li><strong>Generate Cover.</strong> Right-click the cover in the Project tab and Gridshift paints four ideas from your song or your own words, with your ChatGPT plan, your own Gemini key, or a free model on your Mac. Say in words what should change, then export the cover in release size.</li>
+<li><strong>Your artist look on covers.</strong> Keep your name, your logo and pictures you like in Settings under Artist, and take them along to every cover. They are the same on all your Macs through iCloud.</li>
+</ul>
+<h2>Improvements</h2>
+<ul>
+<li><strong>Right-click and drag to delete</strong> clips or notes can now start on empty space, which helps when they are tiny. One drag is one undo step.</li>
+<li><strong>Locator names and bar numbers</strong> in the ruler no longer run into each other when you zoom out. Names that don't fit fade out.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>The sample picker</strong> (⌥S) could crash Gridshift as it opened with a large Library.</li>
+<li><strong>Dragging a marked range</strong> out of a clip shows only its own clips and notes on the way, notes keep their height, and the move is one undo step.</li>
+<li><strong>⌘-drag on a sample track</strong> moves the new clip instead of stretching its waveform and springing back.</li>
+<li><strong>Split Ghost Notes</strong> on the drums of a whole song no longer takes a quiet intro for ghost notes, and Threshold works there again.</li>
+<li><strong>Long sample names</strong> no longer break the labels when you set a Type's preview or save to the Library.</li>
+</ul>
+]]></description>
+      <enclosure
+        url="https://github.com/gridshiftstudio/releases/releases/download/v0.34.5/Gridshift.pkg"
+        type="application/octet-stream"
+        sparkle:edSignature="L1jYxjIR1tZt+GUVmQoCdioSQr2TcepPMYdnHIMjn+EBLK9ZA6hoaRZ8UeDjsgWoINpF922XewbGK9IKxhcWDg=="
+        length="150145834"
+        sparkle:installationType="package"
+      />
+    </item>
+
+    <item>
       <title>Version 0.34.4</title>
       <pubDate>Sat, 26 Dec 2026 20:02:03 +0000</pubDate>
       <sparkle:version>131</sparkle:version>
