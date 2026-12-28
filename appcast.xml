@@ -7,6 +7,43 @@
     <language>en</language>
 
     <item>
+      <title>Version 0.34.6</title>
+      <pubDate>Mon, 28 Dec 2026 09:00:31 +0000</pubDate>
+      <sparkle:version>134</sparkle:version>
+      <sparkle:shortVersionString>0.34.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Features</h2>
+<ul>
+<li><strong>Filter presets by Type, Smart List and tag.</strong> In the Presets tab of ⌥S and ⇧⌘T, type a word and pick a match at the top of the results, as with samples. "reese" offers Bass › Reese.</li>
+</ul>
+<h2>Improvements</h2>
+<ul>
+<li><strong>A new sample plays as loud as the one it replaces</strong>, on sample tracks and in the Sampler, and already while you browse. Your fader and your mix stay as they are.</li>
+<li><strong>Full Song</strong> sets the song's groove as the project groove, so what you add later sits in the same feel. Kick and snare hits start, sort and sound closer to the song.</li>
+<li><strong>Convert Audio to MIDI</strong> finds the notes a bass slides to, and leaves out notes a separated bass, piano, guitar or Other stem does not play.</li>
+<li><strong>Right-click and drag to delete</strong> follows the pointer smoothly, also in songs with thousands of short clips.</li>
+<li><strong>Muted clips are gray, and clips keep their track color</strong> when you zoom out, so a row of short loud hits no longer looks muted.</li>
+<li><strong>More room after the last clip</strong> at any zoom. Hold ⌘ with clips or a range marked and there is room for the whole part.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Replace Drums from Library</strong>, a stem split or Rebuild could silence the instruments on other tracks.</li>
+<li><strong>Load Sound</strong> (⌥S) sorts by similar sound for samples cut from a song too, not only for samples from the Library.</li>
+<li><strong>A sample's waveform</strong> could keep the drawing of the sound you previewed last.</li>
+<li><strong>Melodyne without a license</strong> no longer comes back without notes when you convert audio to MIDI. Gridshift tells you what is missing.</li>
+</ul>
+]]></description>
+      <enclosure
+        url="https://github.com/gridshiftstudio/releases/releases/download/v0.34.6/Gridshift.pkg"
+        type="application/octet-stream"
+        sparkle:edSignature="C3O9jFlVO6EryQjA77Ts0nolXBQNAVhSiVp/1R98xNIQwK59l6d/lknwaMqk4UHP3d75Eqx2Twgddtj8MOJeDQ=="
+        length="150208211"
+        sparkle:installationType="package"
+      />
+    </item>
+
+    <item>
       <title>Version 0.34.5</title>
       <pubDate>Sun, 27 Dec 2026 10:58:23 +0000</pubDate>
       <sparkle:version>133</sparkle:version>
