@@ -7,6 +7,55 @@
     <language>en</language>
 
     <item>
+      <title>Version 0.35.0</title>
+      <pubDate>Tue, 29 Dec 2026 13:40:54 +0000</pubDate>
+      <sparkle:version>135</sparkle:version>
+      <sparkle:shortVersionString>0.35.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Features</h2>
+<ul>
+<li><strong>Compare your song with a released one.</strong> Add reference tracks in Settings under References, or with ⌥⇧R, and press ⌥R while your song plays: you hear the reference at the same place, drop on drop. Press it again for your song. Gridshift finds the tempo, the bars and the drop by itself.</li>
+<li><strong>Find the right reference by ear.</strong> In Choose Reference (⌥⇧R) each song plays from its drop as you step through the list. Return takes it, Escape brings your song back.</li>
+<li><strong>Compare with your own earlier versions</strong> the same way. Every version of the song that has a bounce is in the list.</li>
+<li><strong>The reference sounds as it is.</strong> It goes past everything on Master and is never stretched. In Master's Reference section you move the compared passage by bars.</li>
+<li><strong>Your reference tracks are on all your Macs</strong> through iCloud, with their names and passages.</li>
+<li><strong>Show Ask AI a picture.</strong> Drag a screenshot of a piano roll, a chord chart or a drum pattern onto the chat, or paste it, and ask for the notes as a clip.</li>
+</ul>
+<h2>Improvements</h2>
+<ul>
+<li><strong>The mixer shows in red what goes over 0 dB</strong>, and the peak number stays until it no longer does.</li>
+<li><strong>Load Sound</strong> (⌥S) plays and draws the highlighted sound from the first row on, however fast you step, and gets to it sooner.</li>
+<li><strong>The pointer shows what a drag does</strong>, the same everywhere: a hand on clips, notes and automation points, an eraser while you right-click and drag to delete.</li>
+<li><strong>Splitting into stems waits while your song plays</strong>, so playback stays free of dropouts. Press Space to stop and the split goes on.</li>
+<li><strong>A marked range glides from grid step to grid step</strong> as you drag it.</li>
+<li><strong>Zoomed out, notes and automation lines are softer</strong>, like the waveforms.</li>
+<li><strong>Linked clips stay linked</strong> when you cut and paste them on the same track, and clips you take to another track together stay linked to each other.</li>
+<li><strong>Melda effects show their own interface in the effect strip</strong>, like every other plugin. Effects still shown as sliders stand on the same plate, with switches for on/off settings.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>A double-click on Master</strong> could leave every key dead, Space included.</li>
+<li><strong>A plugin that waits for macOS to ask for access to your files</strong> could close Gridshift while the song was loading.</li>
+<li><strong>Cutting a clip on a track with groove</strong> could move what follows by a few milliseconds.</li>
+<li><strong>Editing notes leaves the other notes alone.</strong> In a clip you had made shorter, changing one note brought back the notes that were cut off.</li>
+<li><strong>Recording automation over a curve</strong> no longer bends the curve before and after the take.</li>
+<li><strong>Dragging several clips</strong> shows exactly what you get when you let go, also on tracks with groove.</li>
+<li><strong>Duplicate</strong> (⌘D) of several clips could put the copies on top of the originals in some songs.</li>
+<li><strong>Linked copies</strong> no longer grow over the clip behind them.</li>
+<li><strong>Stretch Shorter</strong> could make a short clip longer.</li>
+</ul>
+]]></description>
+      <enclosure
+        url="https://github.com/gridshiftstudio/releases/releases/download/v0.35.0/Gridshift.pkg"
+        type="application/octet-stream"
+        sparkle:edSignature="k4uVp5U93C3CVcv9aYwHQtI/gxVNyIFFY1t/YLwgSukbgttkEceKWPzDMiqY4rxm9FFq7gfjx+0ITPe31UKuAA=="
+        length="150586265"
+        sparkle:installationType="package"
+      />
+    </item>
+
+    <item>
       <title>Version 0.34.6</title>
       <pubDate>Mon, 28 Dec 2026 09:00:31 +0000</pubDate>
       <sparkle:version>134</sparkle:version>
