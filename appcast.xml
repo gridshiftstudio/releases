@@ -7,6 +7,70 @@
     <language>en</language>
 
     <item>
+      <title>Version 0.36.0</title>
+      <pubDate>Thu, 31 Dec 2026 14:10:34 +0000</pubDate>
+      <sparkle:version>136</sparkle:version>
+      <sparkle:shortVersionString>0.36.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Features</h2>
+<ul>
+<li><strong>Effects grow when you point at them.</strong> The plugin under the pointer gets large right in the strip and the others move aside, so you turn its knobs without opening a window. A click now works the plugin itself: open the window with <strong>Open in Window</strong> in the toolbar or ⌘-click, and ⌘-drag to reorder. Switch it off under Settings ▸ Plugins ▸ Grow plugins on hover.</li>
+<li><strong>The effect toolbar has a menu.</strong> Click <strong>…</strong> at its end to copy, duplicate or remove the effect, change its preset, or move it to a Return track.</li>
+<li><strong>Turn a sample into an instrument.</strong> Right-click a one-note sample in the Library and choose <strong>Convert to Instrument</strong>. It moves to <strong>Instruments</strong>, next to your plugin presets. <strong>Convert to Sample</strong> turns it back.</li>
+<li><strong>Single notes, chords and pads become instruments by themselves.</strong> Gridshift converts the samples it is sure of and says so in Suggestions, with Undo. It asks you once before it starts; the switch is under Settings ▸ Library.</li>
+<li><strong>Find Preset by Sound shows a list.</strong> Step through the presets closest to a clip, hear each one play its notes, and press Return on the one you want.</li>
+<li><strong>Update a preset.</strong> Change the sound of a track or an effect that plays a preset, and the Inspector offers to save it into the preset. The version before stays in the Trash for 30 days, and your songs keep the sound they have.</li>
+<li><strong>Tag your samples from the keyboard.</strong> In the Library press ⌥T for Type, ⌥G for Genre or ⌥C for Character, type a few letters and press ⌘Return: it is set, and the next sample plays. Or right-click a sample and click a tag at the top of the menu.</li>
+<li><strong>Rearrange the slices of a loop.</strong> Open an audio clip and drag a slice number onto another to swap them, ⌘-drag to copy, double-click to reverse, right-click to delete.</li>
+<li><strong>Compare your song with the reference, part by part.</strong> The new Compare window shows how loud and how wide every frequency is while you play: the whole song, or only drums, bass, vocals or music, over the same part of the reference. Open it with <strong>Compare…</strong> in Master's Reference section.</li>
+<li><strong>Hear your song and the reference equally loud.</strong> Choose <strong>Equal</strong> in the Loudness row under Reference on Master. <strong>Reference</strong> turns your song up instead, so you hear whether the mix holds that loudness.</li>
+<li><strong>New clip mode: Hybrid.</strong> Cuts only the tips of the hardest hits and turns the rest down very fast, so a bass or a whole mix gets louder with less distortion.</li>
+</ul>
+<h2>Improvements</h2>
+<ul>
+<li><strong>Hear the whole chord while you build it.</strong> Move, draw or stamp a note in the piano roll and the notes that start with it sound too.</li>
+<li><strong>Compare two chords with a click each.</strong> ⇧-click between the notes of a chord in the piano roll marks and plays all of it.</li>
+<li><strong>Big songs feel lighter.</strong> Clicks answer sooner, the mixer closes at once, stepping through tracks no longer waits for their effects, and edits of many clips and undo stay fast.</li>
+<li><strong>The Library switches faster</strong> between Samples and Instruments, and no longer slows everything down while it syncs or analyzes.</li>
+<li><strong>Points work the same on every line.</strong> On automation and ducking curves, double-click makes a point, double-click on a point deletes it, and right-click offers Delete. You can also pull a point straight out of the line. Ducking bands and slice markers follow the same clicks.</li>
+<li><strong>Move the view with the mouse wheel.</strong> Press it and drag: the timeline and the piano roll follow your hand in any direction.</li>
+<li><strong>Copy an effect to another track</strong> with ⌘C and ⌘V, or pick <strong>Paste</strong> at the top of Add Effect to choose its place in the chain.</li>
+<li><strong>New plugins appear by themselves</strong> when you open Add Effect or another plugin list. Search for one that is installed as VST3 only, and the list tells you to install the Audio Unit version too.</li>
+<li><strong>⌥S lists similar presets first</strong>, by how close they sound to the one on the track. Your presets are now under Instruments, the installed plugins under Plugins.</li>
+<li><strong>Samples play as audio, instruments play notes.</strong> In the Library the letter keys play a sample's slices, and a sample you drop on the timeline is always an audio clip. Format is Loop or One-Shot; samples you had set to Note become instruments. Smart Lists no longer have a Keys Layout or Controller Layout.</li>
+<li><strong>Choose which clip modes you see</strong> in Settings ▸ Defaults ▸ Clip Modes. Songs that use a hidden one sound the same.</li>
+<li><strong>Your reference tracks are split into parts when you add them</strong>, so a comparison is ready when you need it, and they are named by their title when the file has one.</li>
+<li><strong>Gridshift says when it mutes the sound to protect your ears</strong>, and what to do about it.</li>
+<li><strong>True Peak on Master keeps its color</strong> above −1 dBTP, as a loud song is over it all the time.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>The first chord of a loop</strong> could be silent from the second pass on, when its notes lay a hair before the loop.</li>
+<li><strong>Marking a chord with ⇧-drag plays the whole chord</strong>, whichever side you come from. Notes used to cut each other off.</li>
+<li><strong>A fast marquee</strong> fell behind the pointer.</li>
+<li><strong>Play after deleting a track</strong> with a plugin such as Vital could freeze Gridshift.</li>
+<li><strong>A loud held bass note</strong> could mute the whole song to protect your ears.</li>
+<li><strong>Short dropouts while playing</strong> could come from Gridshift checking its own memory. It no longer does that by itself.</li>
+<li><strong>The arrow keys move one thing.</strong> After ⌘T or a click on another track, they could still move the clip you had selected before instead of the cursor.</li>
+<li><strong>Escape leaves the cursor on the note or automation point you just moved.</strong> It used to jump back to the old place.</li>
+<li><strong>Speeding up a sample on a track with groove</strong> could cut a few milliseconds off the start of the next clip.</li>
+<li><strong>A double-click for a new automation point</strong> could delete the point next to it, and Return on a point put a second one on top of it.</li>
+<li><strong>The tension handle on a falling line</strong> moved against the mouse.</li>
+<li><strong>New tracks from a track in a group keep its color</strong>, as when you split a clip into stems.</li>
+<li><strong>Presets of the built-in Sampler</strong> could play an octave too low or too high. They now go by the note Gridshift heard in their sample.</li>
+</ul>
+]]></description>
+      <enclosure
+        url="https://github.com/gridshiftstudio/releases/releases/download/v0.36.0/Gridshift.pkg"
+        type="application/octet-stream"
+        sparkle:edSignature="u/In3gF3/+cYlSu19Jole+CpdmaHX5JQqMV6zx5zFU01QlWCaSSc3MzxbdCpxAry31gwyoWPIXnyIzfAI/aACQ=="
+        length="153517036"
+        sparkle:installationType="package"
+      />
+    </item>
+
+    <item>
       <title>Version 0.35.0</title>
       <pubDate>Tue, 29 Dec 2026 13:40:54 +0000</pubDate>
       <sparkle:version>135</sparkle:version>
