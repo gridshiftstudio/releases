@@ -7,6 +7,64 @@
     <language>en</language>
 
     <item>
+      <title>Version 0.37.0</title>
+      <pubDate>Sat, 02 Jan 2027 16:36:48 +0000</pubDate>
+      <sparkle:version>137</sparkle:version>
+      <sparkle:shortVersionString>0.37.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h2>Features</h2>
+<ul>
+<li><strong>The Inspector has a new look.</strong> The track name stands big over calm cards, and a track's settings are one short menu each. A folded Sample section already shows the waveform, the tempo and the key. Warp is now part of it, and <strong>Keys</strong> holds the layouts of the letter keys and of your controller.</li>
+<li><strong>An EQ on every track, group and the master.</strong> Switch the picture in the <strong>Mix</strong> section to <strong>Level and Stereo by Frequency</strong>: you see how loud the track is at each frequency. Double-click to make a point and drag it, or drag the line at either end to cut lows or highs. Right-click a point for its shape and its slope.</li>
+<li><strong>Draw how wide a track is.</strong> The lower half of the same picture is the width from low to high: drag the line up for wider, down for mono, for example only below 120 Hz.</li>
+<li><strong>See which track fills which range.</strong> On a group and on the master, the third button shows the parts over each other, each in its own color.</li>
+<li><strong>The Library has a new look.</strong> A big title, one calm list divided into Kicks, Snares and so on, and waveforms in the color of their Type. A player at the bottom shows what you hear and holds Match Project, the star and + to put the sound into your song. Instead of column headers there is one <strong>Sort by</strong> menu, and instead of the side panel a small info window with tempo, key, Type and tags (⌘I).</li>
+<li><strong>The Projects window has a new look too.</strong> Your projects stand under Today, This Week and the months, each with its cover. Space plays the latest version in a player at the bottom, where you can pause, jump to any place and write a comment for the moment you hear. ⌘I shows a project's versions and comments.</li>
+<li><strong>Gridshift speaks German, Spanish, French and Italian.</strong> It follows the language of your Mac. To pick another one for Gridshift alone: System Settings ▸ General ▸ Language &amp; Region ▸ Applications.</li>
+<li><strong>Hear one chord change again and again.</strong> Press ⇧Space in the piano roll: the song plays two beats before and after the change at the cursor, rests a beat and repeats, while you edit the notes. Press again for the next change.</li>
+</ul>
+<h2>Improvements</h2>
+<ul>
+<li><strong>Return Tracks are now Send Tracks.</strong> Your sends go to a Send Track, and it takes the name of its first effect. The Command Palette still finds it under return, aux, bus and FX. Songs and shortcuts stay as they are.</li>
+<li><strong>Songs saved with this version need it on your other Macs too.</strong> An older Gridshift opens them without the new EQ and width, and does not save over them, only as a copy. Songs you already have sound the same; <strong>Convert to EQ</strong> turns an old mix filter into points.</li>
+<li><strong>The piano roll does what you mean.</strong> A click no longer nudges a note, a double-click no longer deletes one, ⌘V pastes at the cursor, a note added to a chord gets its length, and ⌘C takes exactly what a box holds.</li>
+<li><strong>Library sounds start at once.</strong> Instrument presets could stay silent for seconds while the playhead ran.</li>
+<li><strong>Hear what an effect preset does.</strong> Every effect preset now has a preview, also without a sample of your own: first with the effect, then the same sound without it.</li>
+<li><strong>One clear right-click menu in the Library.</strong> Samples, patterns, instruments and effect presets now have the same order. <strong>Set Type</strong> opens your Types, with the ones you used last on top, and one click sets it. <strong>Open Instrument…</strong> shows an instrument preset's window.</li>
+<li><strong>Move a pattern by an octave in the Library.</strong> Point at its row and click the arrow beside its range. Several selected rows move together.</li>
+<li><strong>Your controller plays on time.</strong> Its notes go straight to the instrument, even while the app is busy.</li>
+<li><strong>No more hitch when you click a track with many effects.</strong> The track shows at once, its effects follow right after.</li>
+<li><strong>No more hitch every 30 seconds.</strong> The automatic recovery copy held the app for a moment while you worked. It no longer does.</li>
+<li><strong>Opening a song and bouncing are quicker</strong>, by up to half a second each, as they no longer wait for the audio device.</li>
+<li><strong>Escape leaves you on the track you were editing.</strong> Close the piano roll or the Sample view and its track stays selected, and closing is faster.</li>
+<li><strong>The toolbar at the plugin's own window is the same</strong> as the one over the effect in the strip, with its <strong>…</strong> menu.</li>
+</ul>
+<h2>Fixes</h2>
+<ul>
+<li><strong>Loops you preview with Match Project sit on the beat</strong>, also in songs with plugins that add a delay. They came a little early. On an audio interface at 48 kHz, some also missed their first hit.</li>
+<li><strong>Keys play the instrument you have open from the Library</strong>, not the selected track.</li>
+<li><strong>Songs with many Smooth clips stay light.</strong> With more than 32 of them playing, every stop used to keep more memory. It no longer does, and Play after Stop is ready sooner.</li>
+<li><strong>Plugin editors you never looked at no longer slow the app down.</strong> Stepping quickly through tracks with soothe2 or ShaperBox left some of them drawing unseen.</li>
+<li><strong>Some plugin windows went blank</strong> when they moved between the strip and their own window.</li>
+<li><strong>A plugin no longer goes missing when macOS asks you something</strong> while it loads and you take your time to answer.</li>
+<li><strong>Melodyne edits that could not be loaded are no longer saved over.</strong> Gridshift keeps them as a version first, and muted clips keep theirs.</li>
+<li><strong>Opening the song you already have open keeps your work.</strong> From the Projects window it loaded the song again, and <strong>Don't Save</strong> threw your latest changes away. Now the window just closes.</li>
+<li><strong>A Sampler knob you turn in a song leaves the Library's instrument alone.</strong> In a song not saved since you turned a sample into an instrument, it could change both.</li>
+<li><strong>Trim and ceiling show the song's value again</strong> once their automation no longer answers. They used to stay where a Relative curve had left them.</li>
+<li><strong>The Color menus show their colors again on macOS 27.</strong> In the Inspector, the track list and on markers.</li>
+</ul>
+]]></description>
+      <enclosure
+        url="https://github.com/gridshiftstudio/releases/releases/download/v0.37.0/Gridshift.pkg"
+        type="application/octet-stream"
+        sparkle:edSignature="XqGL3JBMllMBR/PHvBeuA9qx+OYk96Z3k65iJy+FVfSi+/HgRwshA9+rxBa8a7ypwzQkYkLWbBFlWq+V1kNdBw=="
+        length="155257807"
+        sparkle:installationType="package"
+      />
+    </item>
+
+    <item>
       <title>Version 0.36.0</title>
       <pubDate>Thu, 31 Dec 2026 14:10:34 +0000</pubDate>
       <sparkle:version>136</sparkle:version>
